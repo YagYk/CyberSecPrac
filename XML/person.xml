@@ -1,0 +1,10 @@
+<person>
+  <name>Alice</name>
+  <age>25</age>
+  <skills>
+    <skill>python</skill>
+    <skill>sql</skill>
+  </skills>
+  <active>true</active>
+  <projects>null</projects>
+</person>
